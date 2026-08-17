@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="California AI Legal — AI-assisted California criminal-law research, Penal Code resources, court forms, case-preparation tools, and affordable legal-information memberships.">
+<title>California AI Legal | California Criminal Law Research & Self-Help</title>
+<style>
+:root{
+  --ink:#101820; --navy:#0d1b2a; --gold:#c9a45c; --cream:#f7f3eb;
+  --white:#fff; --muted:#66717d; --line:#dfe3e7; --soft:#eef2f5;
+  --shadow:0 24px 70px rgba(13,27,42,.12); --radius:22px;
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.08;margin:0}
+a{text-decoration:none;color:inherit}
+.container{width:min(1160px,92%);margin:auto}
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.9);backdrop-filter:blur(16px);border-bottom:1px solid rgba(223,227,231,.8)}
+.navin{height:76px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.logo{font-family:Georgia,serif;font-size:22px;font-weight:700;letter-spacing:-.5px}.logo span{color:var(--gold)}
+.navlinks{display:flex;gap:26px;font-size:14px;color:#46515c}.navlinks a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;border-radius:999px;font-weight:700;font-size:14px;transition:.2s;border:1px solid transparent;cursor:pointer}
+.btn.gold{background:var(--gold);color:#101820}.btn.gold:hover{transform:translateY(-2px);box-shadow:0 12px 25px rgba(201,164,92,.28)}
+.btn.dark{background:var(--navy);color:#fff}.btn.ghost{border-color:#cfd5da;color:var(--ink)}
+.hero{background:radial-gradient(circle at 80% 20%,rgba(201,164,92,.16),transparent 28%),linear-gradient(135deg,#fbfaf7 0%,#eef2f5 100%);padding:96px 0 82px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.eyebrow{font-size:12px;letter-spacing:2.3px;text-transform:uppercase;color:#866c35;font-weight:800;margin-bottom:18px}
+.hero h1{font-size:clamp(48px,6vw,78px);letter-spacing:-3px;max-width:760px}
+.hero h1 em{font-style:normal;color:#866c35}
+.hero p{font-size:19px;color:#4e5963;max-width:680px;margin:25px 0 30px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}.micro{font-size:12px;color:#68737d;margin-top:16px}.muted{color:#b9c3cb}.feature .btn{margin-top:10px}
+.card{background:rgba(255,255,255,.84);border:1px solid rgba(255,255,255,.8);box-shadow:var(--shadow);border-radius:var(--radius)}
+.intake{padding:28px}.intake .badge{display:inline-block;padding:7px 10px;border-radius:999px;background:var(--soft);font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+.intake h3{font-size:27px;margin-top:17px}.intake p{font-size:14px;margin:9px 0 20px}
+.field{display:grid;gap:7px;margin:12px 0}.field label{font-size:12px;font-weight:800;color:#46515c}.field input,.field select{width:100%;padding:13px 14px;border:1px solid #d7dde2;border-radius:12px;background:#fff;font:inherit}
+.notice{font-size:11px;color:#6c7680;background:#f7f8f9;padding:11px;border-radius:10px;margin-top:13px}
+section{padding:90px 0}.section-head{max-width:720px;margin-bottom:42px}.section-head h2{font-size:clamp(38px,4vw,54px);letter-spacing:-1.5px}.section-head p{color:var(--muted);font-size:17px;margin-top:15px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:35px}.stat{padding:24px;background:var(--cream);border-radius:18px}.stat strong{font:700 32px Georgia,serif}.stat span{display:block;color:var(--muted);font-size:13px;margin-top:4px}
+.problem{background:var(--navy);color:#fff}.problem p,.problem .muted{color:#b9c3cb}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{padding:28px;background:#fff;border:1px solid var(--line);border-radius:20px;transition:.25s}.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.feature .num{font-size:12px;color:#a38343;font-weight:900;letter-spacing:2px}.feature h3{font-size:25px;margin:13px 0}.feature p{color:var(--muted);font-size:14px}
+.darkcards .feature{background:#122333;border-color:#233747}.darkcards .feature p{color:#b9c3cb}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.step{padding:24px 20px;border-top:2px solid var(--gold)}.step b{font-size:12px;color:#8d713b}.step h3{font-size:21px;margin:10px 0}.step p{font-size:13px;color:var(--muted)}
+.pricing{background:var(--cream)}.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.price{padding:30px;background:#fff;border:1px solid #ddd7c9;border-radius:22px;position:relative}.price.featured{border:2px solid var(--gold);transform:translateY(-8px)}.popular{position:absolute;right:18px;top:18px;background:var(--gold);padding:6px 9px;border-radius:999px;font-size:10px;font-weight:900}.price h3{font-size:27px}.price .amount{font:700 40px Georgia,serif;margin:18px 0 3px}.price .per{font-size:12px;color:var(--muted)}.price ul{padding-left:18px;color:#52606b;font-size:14px;min-height:150px}.price li{margin:9px 0}
+.portfolio{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.project{min-height:250px;padding:30px;border-radius:22px;background:linear-gradient(145deg,#122333,#23394a);color:#fff;display:flex;flex-direction:column;justify-content:flex-end}.project.light{background:#eee9df;color:var(--ink)}.project small{letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);font-weight:800}.project h3{font-size:30px;margin:9px 0}.project p{font-size:13px;color:#c7d0d7;margin:0}.project.light p{color:#5d6670}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:65px;align-items:center}.seal{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff 48%,#e9e2d2 49%,#c9a45c 51%,#fff 53%);display:grid;place-items:center;max-width:350px;margin:auto;text-align:center;padding:70px;font-family:Georgia,serif;font-size:28px}.about p{color:var(--muted)}
+.faq{max-width:850px}.faq details{border-bottom:1px solid var(--line);padding:20px 0}.faq summary{cursor:pointer;font-weight:800}.faq p{color:var(--muted);font-size:14px}
+.contact{background:linear-gradient(135deg,#f8f5ed,#edf2f5)}.contactbox{display:grid;grid-template-columns:1fr .8fr;gap:40px;align-items:center}.contact h2{font-size:55px}.contact p{color:var(--muted)}.contact-form{padding:28px}.contact-form textarea{min-height:120px;resize:vertical}
+footer{background:#09141e;color:#b9c3cb;padding:55px 0 25px}.footgrid{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:30px}.footgrid h3{color:#fff;font-size:19px;margin-bottom:13px}.footgrid a{display:block;font-size:13px;margin:8px 0}.disclaimer{border-top:1px solid #25333f;margin-top:35px;padding-top:20px;font-size:11px;color:#8e9aa4}
+.toast{position:fixed;right:18px;bottom:18px;background:#101820;color:#fff;padding:14px 18px;border-radius:12px;box-shadow:var(--shadow);display:none;z-index:30;font-size:13px}
+@media(max-width:850px){
+ .navlinks{display:none}.navin{height:66px}.hero{padding:62px 0}.hero-grid,.about,.contactbox,.portfolio{grid-template-columns:1fr;gap:30px}.hero h1{letter-spacing:-2px}.stats,.cards,.prices{grid-template-columns:1fr}.process{grid-template-columns:1fr 1fr}.price.featured{transform:none}.seal{max-width:240px}
+ section{padding:65px 0}.contact h2{font-size:43px}.footgrid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:520px){.process,.footgrid{grid-template-columns:1fr}.hero p{font-size:17px}.btn{width:100%}.cta-row{display:grid}.intake{padding:20px}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="container navin">
+    <a class="logo" href="#">California <span>AI</span> Legal</a>
+    <div class="navlinks">
+      <a href="#services">Services</a><a href="#legal-tools">Research</a><a href="#case-prep">Case Prep</a><a href="#pricing">Membership</a><a href="#about">About</a>
+    </div>
+    <a class="btn dark" href="#contact">Get Started</a>
+  </div>
+</nav>
+
+<header class="hero">
+ <div class="container hero-grid">
+  <div>
+   <div class="eyebrow">California Criminal-Law Information • AI-Powered Research</div>
+   <h1>Know your rights.<br><em>Understand your case.</em><br>Move forward.</h1>
+   <p>California AI Legal turns complex California criminal-law information into clear, organized explanations—so you can understand charges, procedures, Penal Code provisions, and questions to take to a qualified attorney.</p>
+   <div class="cta-row">
+     <a class="btn gold" href="#contact">Start Your Case Review</a>
+     <a class="btn ghost" href="#services">Explore Services</a>
+   </div>
+   <div class="micro">Affordable information support. Private by design. Not a law firm and not a substitute for an attorney.</div>
+  </div>
+  <div class="card intake">
+   <span class="badge">60-second starting point</span>
+   <h3>What are you facing?</h3>
+   <p>Select a topic and we'll organize the key California-law questions to investigate.</p>
+   <div class="field"><label>CASE TYPE</label><select id="caseType"><option>Misdemeanor</option><option>Felony</option><option>Infraction / citation</option><option>Probation / sentencing</option><option>Record clearing</option><option>Not sure</option></select></div>
+   <div class="field"><label>COUNTY</label><input id="county" placeholder="e.g., Humboldt"></div>
+   <div class="field"><label>WHAT DO YOU NEED?</label><input id="need" placeholder="e.g., understand my charges"></div>
+   <button class="btn gold" style="width:100%" onclick="startReview()">Build My Research Path</button>
+   <div class="notice">For urgent matters, court deadlines, arrest situations, or active criminal proceedings, contact a California-licensed criminal-defense attorney or public defender immediately.</div>
+  </div>
+ </div>
+</header>
+
+<section id="services">
+ <div class="container">
+  <div class="section-head">
+   <div class="eyebrow">A smarter starting point</div>
+   <h2>Clarity before the next court date.</h2>
+   <p>Designed for Californians who need understandable legal information but cannot begin with a traditional high-cost legal consultation.</p>
+  </div>
+  <div class="cards">
+   <article class="feature"><div class="num">01 / PENAL CODE</div><h3>California Code Research</h3><p>Explore relevant California Penal Code provisions, definitions, elements, and related legal concepts in plain language—with source links for verification.</p></article>
+   <article class="feature"><div class="num">02 / CASE ROADMAP</div><h3>Case-Process Education</h3><p>Understand common stages such as charging, arraignment, pretrial activity, trial, sentencing, and post-sentence options.</p></article>
+   <article class="feature"><div class="num">03 / PREPARE</div><h3>Questions to Ask Counsel</h3><p>Generate a structured list of questions and documents to discuss with your public defender or private attorney.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="problem">
+ <div class="container">
+  <div class="section-head">
+   <div class="eyebrow" style="color:#d6b979">The problem</div>
+   <h2>Legal language shouldn't leave you in the dark.</h2>
+   <p class="muted">When you're facing a criminal charge, the uncertainty can be as overwhelming as the paperwork. California AI Legal helps you organize information without pretending to replace the professional judgment of counsel.</p>
+  </div>
+  <div class="cards darkcards">
+   <article class="feature"><div class="num">01</div><h3>Decode</h3><p>Turn unfamiliar statutes and court terminology into readable explanations.</p></article>
+   <article class="feature"><div class="num">02</div><h3>Organize</h3><p>Separate what you know, what you need to verify, and what you should ask a lawyer.</p></article>
+   <article class="feature"><div class="num">03</div><h3>Act responsibly</h3><p>Use reliable public sources and know when the situation calls for immediate legal counsel.</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="legal-tools" style="background:#f8fafb">
+ <div class="container">
+  <div class="section-head">
+   <div class="eyebrow">California legal research tools</div>
+   <h2>Search the Penal Code. Find official court forms.</h2>
+   <p>Use official California sources to research statutes and locate current Judicial Council court forms. California AI Legal helps you organize what you find; always verify the current official source before filing anything.</p>
+  </div>
+
+  <div class="cards">
+   <article class="feature" style="grid-column:span 2">
+    <div class="num">PENAL CODE SEARCH</div>
+    <h3>Search California Penal Code</h3>
+    <p>Look up a Penal Code section by number or search California codes by keyword. Searches open the official California Legislative Information website.</p>
+    <div class="field"><label>PENAL CODE SECTION</label><input id="penalSection" placeholder="Example: 459, 496, 1203.4"></div>
+    <div class="field"><label>KEYWORD OR PHRASE</label><input id="penalKeyword" placeholder="Example: burglary, probation, expungement"></div>
+    <div class="cta-row">
+      <button class="btn gold" onclick="searchPenalCode()">Search Penal Code</button>
+      <a class="btn ghost" href="https://leginfo.legislature.ca.gov/faces/codedisplayexpand.xhtml?tocCode=PEN" target="_blank" rel="noopener">Browse Penal Code</a>
+      <a class="btn ghost" href="https://leginfo.legislature.ca.gov/faces/codesTextSearch.xhtml" target="_blank" rel="noopener">Advanced Code Search</a>
+    </div>
+    <div class="notice">Official source: California Legislative Information. The Penal Code is divided into Parts covering crimes and punishments, criminal procedure, imprisonment, prevention/apprehension, and other subjects.</div>
+   </article>
+
+   <article class="feature">
+    <div class="num">COURT FORMS</div>
+    <h3>Download California Court Forms</h3>
+    <p>Search current Judicial Council forms by form number, title, or category. Criminal forms include CR-series forms and other forms used in criminal proceedings.</p>
+    <div class="field"><label>FORM NUMBER OR TITLE</label><input id="formQuery" placeholder="Example: CR-180 or Petition for Dismissal"></div>
+    <button class="btn dark" style="width:100%" onclick="searchCourtForms()">Find & Download Forms</button>
+    <a class="btn ghost" style="width:100%;margin-top:10px" href="https://selfhelp.courts.ca.gov/find-forms?query=criminal" target="_blank" rel="noopener">Browse Criminal Forms</a>
+    <div class="notice">California Courts advises users to use the current version of a form and notes that local Superior Courts may require additional local forms.</div>
+   </article>
+  </div>
+
+  <div class="card" style="padding:26px;margin-top:18px;background:#fff">
+   <div class="eyebrow">Form library quick access</div>
+   <div class="cards" style="grid-template-columns:repeat(4,1fr)">
+    <a class="feature" href="https://selfhelp.courts.ca.gov/find-forms?query=CR-101" target="_blank" rel="noopener"><div class="num">CR-101</div><h3>Plea Form</h3><p>Felony plea form with explanations and waiver of rights.</p></a>
+    <a class="feature" href="https://selfhelp.courts.ca.gov/find-forms?query=CR-105" target="_blank" rel="noopener"><div class="num">CR-105</div><h3>Financial Statement</h3><p>Eligibility for appointment of counsel and related public-expense matters.</p></a>
+    <a class="feature" href="https://selfhelp.courts.ca.gov/find-forms?query=CR-180" target="_blank" rel="noopener"><div class="num">CR-180</div><h3>Petition for Dismissal</h3><p>Criminal record-clearing form currently listed by California Courts.</p></a>
+    <a class="feature" href="https://selfhelp.courts.ca.gov/find-forms" target="_blank" rel="noopener"><div class="num">ALL FORMS</div><h3>Official Library</h3><p>Search Judicial Council forms by number, title, or category.</p></a>
+   </div>
+  </div>
+
+  <p class="micro"><strong>Important:</strong> The official California Courts system generally refers to these as Judicial Council forms, not “OMB forms.” If by “OMB forms” you mean a particular federal Office of Management and Budget form, that should be identified separately. This website does not guarantee that a form is appropriate for a particular case, county, deadline, or filing.</p>
+ </div>
+</section>
+
+
+<section id="case-prep" style="background:#fff">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Case Preparation Center</div>
+   <h2>Organize the questions, documents, and deadlines that matter.</h2>
+   <p>Use guided prompts to prepare for a conversation with counsel. These tools organize information; they do not decide legal strategy or provide representation.</p>
+  </div>
+  <div class="cards">
+   <article class="feature"><div class="num">01 / CHARGES</div><h3>What am I charged with?</h3><p>Identify the alleged offense, Penal Code section, classification, and questions that need verification.</p><a class="btn ghost" href="#contact">Start charge review</a></article>
+   <article class="feature"><div class="num">02 / NEXT STEPS</div><h3>What happens next?</h3><p>Build a general procedural roadmap and identify the next court event or deadline you need to confirm.</p><a class="btn ghost" href="#contact">Build my roadmap</a></article>
+   <article class="feature"><div class="num">03 / COUNSEL</div><h3>What should I ask?</h3><p>Create a focused attorney-question list so limited appointment time can be used efficiently.</p><a class="btn ghost" href="#contact">Create questions</a></article>
+   <article class="feature"><div class="num">04 / DOCUMENTS</div><h3>What should I gather?</h3><p>Organize notices, court papers, charging documents, correspondence, and other items to discuss with counsel.</p><a class="btn ghost" href="#contact">Build checklist</a></article>
+   <article class="feature"><div class="num">05 / DEADLINES</div><h3>What deadlines matter?</h3><p>Record dates you have been given and create reminders to verify filing or appearance requirements.</p><a class="btn ghost" href="#contact">Track dates</a></article>
+   <article class="feature"><div class="num">06 / COURTHOUSE</div><h3>Where do I go?</h3><p>Find the appropriate California Superior Court and confirm local filing, appearance, and form requirements.</p><a class="btn ghost" href="#contact">Find my court</a></article>
+  </div>
+ </div>
+</section>
+
+<section id="how">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Simple by design</div><h2>From confusion to a clearer next step.</h2></div>
+  <div class="process">
+   <div class="step"><b>STEP 01</b><h3>Tell us the issue</h3><p>Choose your case type and describe what you need to understand.</p></div>
+   <div class="step"><b>STEP 02</b><h3>Research</h3><p>Use AI-assisted organization to identify relevant California-law topics and official sources.</p></div>
+   <div class="step"><b>STEP 03</b><h3>Review</h3><p>Receive a plain-language research path and questions for counsel.</p></div>
+   <div class="step"><b>STEP 04</b><h3>Take the next step</h3><p>Use the information to prepare for a conversation with qualified legal counsel.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="pricing" class="pricing">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Accessible membership</div><h2>Premium tools. Flexible access.</h2><p>Choose the level of information support that fits your situation. Memberships provide educational and research-oriented tools—not legal representation.</p></div>
+  <div class="prices">
+   <article class="price"><h3>Essential</h3><div class="amount">$79</div><div class="per">per year</div><ul><li>California criminal-law research prompts</li><li>Penal Code topic explorer</li><li>Case-process education</li><li>Questions-for-counsel builder</li></ul><a class="btn ghost" style="width:100%" href="#contact">Choose Essential</a></article>
+   <article class="price featured"><span class="popular">MOST POPULAR</span><h3>Advantage</h3><div class="amount">$149</div><div class="per">per year</div><ul><li>Everything in Essential</li><li>Expanded research workflows</li><li>Document & issue organization</li><li>Priority educational support</li></ul><a class="btn gold" style="width:100%" href="#contact">Choose Advantage</a></article>
+   <article class="price"><h3>Premier</h3><div class="amount">$299</div><div class="per">per year</div><ul><li>Everything in Advantage</li><li>Advanced case-prep workflows</li><li>Multi-issue research organization</li><li>Enhanced member resources</li></ul><a class="btn dark" style="width:100%" href="#contact">Choose Premier</a></article>
+  </div>
+  <p class="micro">Pricing shown is a proposed website concept and should be reviewed by qualified California counsel for compliance with applicable legal-services, advertising, consumer-protection, and unauthorized-practice rules before launch.</p>
+ </div>
+</section>
+
+
+<section id="member-area" style="background:#101820;color:#fff">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow" style="color:#d6b979">Member experience</div>
+   <h2>One secure place for your research paths.</h2>
+   <p class="muted">The front-end is ready for production authentication and a member dashboard. This static site does not store passwords or sensitive case information.</p>
+  </div>
+  <div class="cards darkcards">
+   <article class="feature"><div class="num">DASHBOARD</div><h3>My Research</h3><p>Save research topics, Penal Code sections, official-source links, and questions for counsel.</p><a class="btn gold" href="#contact">Request Member Access</a></article>
+   <article class="feature"><div class="num">SECURE ACCESS</div><h3>Login / Account</h3><p>Connect this button to a secure authentication provider before launch.</p><button class="btn ghost" onclick="showToast('Member login is a deployment placeholder. Connect secure authentication before launch.')">Member Login</button></article>
+   <article class="feature"><div class="num">PRIVACY</div><h3>Information Control</h3><p>Use data minimization, encryption, access controls, retention rules, and a secure intake system for production.</p><a class="btn ghost" href="#privacy">View Privacy Notice</a></article>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Research portfolio</div><h2>Built around real questions people ask.</h2></div>
+  <div class="portfolio">
+   <article class="project"><small>Research Path / 01</small><h3>“What does this charge actually mean?”</h3><p>Map the allegation to the relevant statute, definitions, common procedural terms, and questions for counsel.</p></article>
+   <article class="project light"><small>Research Path / 02</small><h3>“What happens next?”</h3><p>Understand the typical criminal-court sequence and identify the next milestone to verify.</p></article>
+   <article class="project light"><small>Research Path / 03</small><h3>“Can my record be cleared?”</h3><p>Explore record-clearing concepts and official California Courts resources for further review.</p></article>
+   <article class="project"><small>Research Path / 04</small><h3>“What should I ask my lawyer?”</h3><p>Create a focused, case-specific question list so limited attorney time is used efficiently.</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="about">
+ <div class="container about">
+  <div class="seal">California<br><span style="color:#866c35">AI</span><br>Legal</div>
+  <div>
+   <div class="eyebrow">Our philosophy</div><h2>Technology should make legal information easier to understand—not make promises it cannot keep.</h2>
+   <p>California AI Legal was conceived around a simple problem: people can encounter life-changing criminal-law questions long before they have the money, time, or confidence to navigate a traditional legal-services experience.</p>
+   <p>Our approach combines AI-assisted organization with public California legal resources. The goal is not to “replace your lawyer.” The goal is to help you understand the landscape, prepare better questions, and recognize when professional representation is essential.</p>
+   <a class="btn dark" href="#contact">See How It Works</a>
+  </div>
+ </div>
+</section>
+
+
+<section id="resources" style="background:#f7f3eb">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">California resource center</div><h2>Go directly to authoritative sources.</h2>
+   <p>California AI Legal organizes public resources rather than replacing them. Verify current statutes, forms, deadlines, and local requirements at the official source.</p>
+  </div>
+  <div class="cards">
+   <a class="feature" href="https://leginfo.legislature.ca.gov/" target="_blank" rel="noopener"><div class="num">STATE LAW</div><h3>California Legislative Information</h3><p>Official California codes, including the Penal Code.</p></a>
+   <a class="feature" href="https://selfhelp.courts.ca.gov/find-forms" target="_blank" rel="noopener"><div class="num">COURT FORMS</div><h3>Judicial Council Forms</h3><p>Search current statewide forms by topic or form number.</p></a>
+   <a class="feature" href="https://selfhelp.courts.ca.gov/criminal-court" target="_blank" rel="noopener"><div class="num">COURT GUIDE</div><h3>California Criminal Court Self-Help</h3><p>Official educational information about criminal court procedures.</p></a>
+   <a class="feature" href="https://www.courts.ca.gov/find-my-court.htm" target="_blank" rel="noopener"><div class="num">LOCAL COURT</div><h3>Find Your Superior Court</h3><p>Locate county-specific court information and local requirements.</p></a>
+  </div>
+ </div>
+</section>
+
+<section id="faq">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Questions</div><h2>Important answers, upfront.</h2></div>
+  <div class="faq">
+   <details open><summary>Is California AI Legal a law firm?</summary><p>No. California AI Legal is designed as an AI-assisted legal-information and research-support service. Unless separately identified as a licensed attorney or law firm, it does not provide legal representation.</p></details>
+   <details><summary>Can it give me legal advice?</summary><p>The website should be operated as an educational and research tool, not as a substitute for individualized legal advice or representation. Users should verify important conclusions with a California-licensed attorney.</p></details>
+   <details><summary>What if I cannot afford a lawyer?</summary><p>California Courts explains that people charged with misdemeanors or felonies who cannot afford a lawyer generally have a right to a court-appointed lawyer. Tell the judge at arraignment if you cannot afford counsel.</p></details>
+   <details><summary>Where does the California-law information come from?</summary><p>The intended source hierarchy prioritizes official California legislative materials, California Courts self-help resources, and other authoritative public sources. Always verify the current text and applicability of a statute.</p></details>
+   <details><summary>Can I use this if I have court tomorrow?</summary><p>You can use it to organize questions and public information, but urgent deadlines and active criminal proceedings require immediate contact with qualified counsel or your public defender.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="container contactbox">
+  <div><div class="eyebrow">Start here</div><h2>Get clarity. Then get the right help.</h2><p>Tell us what you're trying to understand. We'll use your answers to suggest an educational research path. No courtroom promises. No fake certainty. Just a clearer starting point.</p></div>
+  <form class="card contact-form" onsubmit="submitForm(event)">
+   <div class="field"><label>NAME</label><input required placeholder="Your name"></div>
+   <div class="field"><label>EMAIL</label><input type="email" required placeholder="you@example.com"></div>
+   <div class="field"><label>WHAT CAN WE HELP YOU UNDERSTAND?</label><textarea required placeholder="Briefly describe what you need to understand. Do not include sensitive information, passwords, SSNs, medical records, or confidential attorney communications."></textarea></div>
+   <button class="btn gold" style="width:100%">Request a Starting Path</button>
+   <div class="notice">This demo form does not transmit information. Connect it to your compliant form/CRM provider before launch.</div>
+  </form>
+ </div>
+</section>
+
+
+<section id="privacy">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Privacy</div><h2>Privacy notice</h2>
+   <p>Production privacy terms must match the actual technology, vendors, cookies, analytics, payment systems, and data retention practices used by California AI Legal.</p>
+  </div>
+  <div class="card" style="padding:28px">
+   <p><strong>Data minimization.</strong> Do not submit Social Security numbers, passwords, medical records, confidential attorney-client communications, or other highly sensitive information through this demo form.</p>
+   <p><strong>Production requirement.</strong> Before launch, connect intake and account functions to a vetted secure provider, publish a complete privacy policy, identify service providers and retention periods, and provide legally required consumer disclosures.</p>
+   <p><strong>No attorney-client relationship.</strong> Submission of information through this website does not create an attorney-client relationship.</p>
+  </div>
+ </div>
+</section>
+
+<section id="terms" style="background:#f7f3eb">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Terms</div><h2>Terms of use</h2>
+   <p>These are launch placeholders and should be replaced with attorney-reviewed terms before accepting paid memberships.</p>
+  </div>
+  <div class="card" style="padding:28px">
+   <p><strong>Educational use.</strong> The service provides general legal information and AI-assisted research organization, not legal advice or representation.</p>
+   <p><strong>No guarantee.</strong> AI output may be incomplete, outdated, or inaccurate. Users must verify important information against official sources and qualified counsel.</p>
+   <p><strong>Urgent matters.</strong> Do not use the service as a substitute for immediate legal representation, emergency assistance, court instructions, or advice from a California-licensed attorney or public defender.</p>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="container">
+  <div class="footgrid">
+   <div><h3>California AI Legal</h3><p style="font-size:13px">California criminal-law information, research organization, and self-help education—designed for accessibility.</p></div>
+   <div><h3>Official resources</h3>
+    <a href="https://leginfo.legislature.ca.gov/" target="_blank" rel="noopener">California Legislative Information</a>
+    <a href="https://selfhelp.courts.ca.gov/criminal-court" target="_blank" rel="noopener">California Courts Criminal Guide</a>
+    <a href="https://selfhelp.courts.ca.gov/" target="_blank" rel="noopener">California Courts Self-Help</a>
+   </div>
+   <div><h3>Navigate</h3><a href="#services">Services</a><a href="#legal-tools">Research Center</a><a href="#case-prep">Case Preparation</a><a href="#pricing">Membership</a><a href="#member-area">Member Area</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#resources">Official Resources</a><a href="#privacy">Privacy</a><a href="#terms">Terms</a><a href="#contact">Contact</a></div>
+  </div>
+  <div class="disclaimer"><strong>DEPLOYMENT NOTE:</strong> This file is self-contained and custom-domain ready. Upload it as <code>index.html</code> to your static host. Replace demo intake, authentication, analytics, and payment placeholders with secure production services before launch.<br><br><strong>IMPORTANT DISCLAIMER:</strong> California AI Legal is not a law firm unless expressly stated otherwise, does not provide legal representation, and AI output can be incomplete or inaccurate. This website is for general legal information and educational purposes only and does not create an attorney-client relationship. Nothing on this site should be relied upon as legal advice. For individualized advice, contact a California-licensed attorney or public defender. If you are in immediate danger or have an urgent criminal-law deadline, contact the appropriate emergency or legal authority. Review all business practices, advertising, subscriptions, privacy terms, and workflows with qualified California counsel before launch.</div>
+  <div style="margin-top:18px;font-size:11px">© 2026 California AI Legal. Concept website.</div>
+ </div>
+</footer>
+<div class="toast" id="toast"></div>
+<script>
+function searchPenalCode(){
+ const section=document.getElementById('penalSection').value.trim();
+ const keyword=document.getElementById('penalKeyword').value.trim();
+ if(section){
+   window.open('https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum='+encodeURIComponent(section)+'&lawCode=PEN','_blank','noopener');
+ } else if(keyword){
+   window.open('https://leginfo.legislature.ca.gov/faces/codesTextSearch.xhtml','_blank','noopener');
+   showToast('Opening the official California code text-search page. Enter your keyword there and select Penal Code.');
+ } else {
+   window.open('https://leginfo.legislature.ca.gov/faces/codedisplayexpand.xhtml?tocCode=PEN','_blank','noopener');
+ }
+}
+function searchCourtForms(){
+ const q=document.getElementById('formQuery').value.trim();
+ if(q){
+   window.open('https://selfhelp.courts.ca.gov/find-forms?query='+encodeURIComponent(q),'_blank','noopener');
+ } else {
+   window.open('https://selfhelp.courts.ca.gov/find-forms','_blank','noopener');
+ }
+}
+function startReview(){
+ const type=document.getElementById('caseType').value, county=document.getElementById('county').value||'your county', need=document.getElementById('need').value||'understand my situation';
+ showToast(`Research path started: ${type} • ${county} • ${need}`);
+ document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+}
+function submitForm(e){
+ e.preventDefault();
+ showToast('Demo submitted — connect this form to your secure, compliant intake system before launch.');
+ e.target.reset();
+}
+function showToast(msg){
+ const t=document.getElementById('toast'); t.textContent=msg; t.style.display='block';
+ setTimeout(()=>t.style.display='none',4200);
+}
+</script>
+</body>
+</html>
